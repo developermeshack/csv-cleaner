@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSV Cleaner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>CSV Cleaner</h1>
+    <p>Your file stays on this device. Nothing is uploaded.</p>
+
+    <label class="file">Choose a CSV file <input type="file" id="file" accept=".csv,text/csv"></label>
+
+    <form id="options" onsubmit="return false">
+      <label><input type="checkbox" id="trim" checked> Tidy spaces</label>
+      <label><input type="checkbox" id="empty" checked> Remove empty rows</label>
+      <label><input type="checkbox" id="duplicates" checked> Remove duplicates</label>
+      <label>Fill blanks with <input type="text" id="fill" placeholder="leave blank"></label>
+    </form>
+
+    <h2 id="name"></h2>
+    <p id="summary" role="status"></p>
+    <div class="scroll"><table id="table"></table></div>
+    <button id="download" type="button">Download clean CSV</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
